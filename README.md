@@ -1,7 +1,4 @@
-# Επικεφαλίδα
+# Γνωστικά αντικείμενα
 
-## Απαιτήσεις
-- **Windows 11**
-- *16 GB Ram*
-- ***10 GB Disk***
-- [Python](https://www.python.org) 3.10 ή <font color="red">νεότερη</font>
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+HTML
