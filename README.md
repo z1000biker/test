@@ -1,5 +1,6 @@
 # test
 ## Απαιτήσεις
 - Windows 11
--- 16 GB Ram
-- 10 GB Disk
+  - 16 GB Ram
+  - 10 GB Disk
+- Microsoft Account
